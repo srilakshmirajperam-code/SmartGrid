@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Smart Grid Analytics
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <h1>
+    Intelligent Smart Grid Analytics
+   </h1>
+   <div class="header-actions"><span class="prototype">● Live Grid Analytics | Hybrid Monitoring</span><button id="theme" type="button" class="action">☀ Light mode</button></div>
+  </header>
+  <main>
+   <section class="card" id="login">
+    <div class="login-icon">⚡</div><h2>
+     Welcome back
+    </h2>
+    <p class="muted">Sign in to access live electricity analytics and intelligent grid management.</p><input id="username" placeholder="Username" value="admin"/>
+    <input id="password" placeholder="Password" type="password"/>
+    <button class="action" id="signIn">
+     Sign in
+    </button>
+   </section>
+   <p id="message" role="status">
+   </p>
+   <div hidden="" id="app">
+    <aside id="navigation"><div class="brand">⚡ GRID INTELLIGENCE<small>ENERGY OPERATIONS</small></div><button class="navbtn active" id="overview">◈ Overview</button></aside><div class="workspace"><div class="toolbar"><strong>Operations dashboard</strong><span id="roleLabel" class="badge"></span>
+    <button class="action" id="logout">
+     Logout
+    </button>
+    <button class="action" id="simulate">
+     Run simulation
+    </button>
+    <button class="action" id="auto">
+     Start auto simulation
+    </button>
+    <button class="action" id="report">
+     Generate report
+    </button>
+    </div><div class="hero"><div><small>SMART ENERGY • AI ANALYTICS</small><h2>Smart Grid Intelligence Center</h2><p>Monitor real-world electricity demand, AI forecasts and simulated grid operations.</p></div><div class="hero-symbol" aria-hidden="true">⚡</div></div><section class="kpis" id="kpis">
+    </section>
+<section class="card" id="liveDemandPanel">
+    <div class="live-header">
+        <div>
+            <h3>Live Electricity Demand & AI Forecasting - PJM</h3>
+            <p class="muted">Source: U.S. Energy Information Administration</p>
+        </div>
+        <button class="action" id="refreshLive" type="button">
+            Refresh Live Data
+        </button>
+    </div>
+
+    <div class="live-grid">
+        <div class="live-kpi live-actual">
+            <span>Actual Hourly Demand</span>
+            <h2 id="liveActual">--</h2>
+            <small>MWh</small>
+        </div>
+
+        <div class="live-kpi live-predicted">
+            <span>Next-Hour Predicted Demand</span>
+            <h2 id="livePredicted">--</h2>
+            <small>MWh</small>
+        </div>
+
+        <div class="live-kpi live-model">
+            <span>Model R&sup2; Score</span>
+            <h2 id="liveR2">--</h2>
+            <small>Random Forest</small>
+        </div>
+    </div>
+
+    <div class="live-metrics">
+        <div>
+            <span>Mean Absolute Error</span>
+            <h3 id="liveMAE">--</h3>
+        </div>
+        <div>
+            <span>Root Mean Square Error</span>
+            <h3 id="liveRMSE">--</h3>
+        </div>
+        <div>
+            <span>Training Records</span>
+            <h3 id="liveTraining">--</h3>
+        </div>
+        <div>
+            <span>Testing Records</span>
+            <h3 id="liveTesting">--</h3>
+        </div>
+    </div>
+
+    <p id="liveObservedTime">Observation time: --</p>
+    <p id="liveForecastTime">Forecast time: --</p>
+    <p id="liveStatus" role="status">Waiting for live electricity data...</p>
+</section>
+    <div class="grid2">
+     <section class="card">
+      <h3>
+       Simulated 24-hour ML Load Forecast (MW)
+      </h3>
+      <canvas class="chart" id="forecast" aria-label="24-hour forecast">
+      </canvas>
+     </section>
+     <section class="card">
+      <h3>
+       Digital grid representation
+      </h3>
+      <div id="twin">
+      </div>
+      <p>
+       Asset-linked synthetic measurements; not a power-flow solver.
+      </p>
+     </section>
+    </div>
+    <div class="grid2">
+     <section class="card">
+      <h3>
+       Demand shifting scenario
+      </h3>
+      <canvas class="chart" id="optimization">
+      </canvas>
+      <div class="legend"><span>● Baseline</span><span>● Shifted demand</span></div><p id="saving">
+      </p>
+     </section>
+     <section class="card">
+      <h3>
+       Model evaluation (synthetic holdout)
+      </h3>
+      <pre id="metrics"></pre>
+     </section>
+    </div>
+    <section class="card">
+     <h3 id="erp">
+      ERP and operational records
+     </h3>
+     <select id="module">
+     </select>
+     <button class="action" id="refresh">
+      Refresh
+     </button>
+     <button class="action" id="export">
+      Export CSV
+     </button>
+     <form id="editor">
+     </form>
+     <div id="records" style="overflow:auto">
+     </div>
+    </section>
+    <section class="card" id="userPanel">
+     <h3>
+      Create user (administrator)
+     </h3>
+     <form id="userForm">
+      <input name="username" placeholder="Username" required=""/>
+      <input minlength="8" name="password" placeholder="Password" required="" type="password"/>
+      <select name="role">
+       <option>
+        viewer
+       </option>
+       <option>
+        operator
+       </option>
+       <option>
+        admin
+       </option>
+      </select>
+      <button class="action">
+       Create user
+      </button>
+     </form>
+    </section>
+   </div></div>
+  </main>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
+
+
+

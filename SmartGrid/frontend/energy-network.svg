@@ -1,0 +1,51 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+
+<defs>
+    <radialGradient id="glow">
+        <stop offset="0%" stop-color="#22d3ee" stop-opacity=".4"/>
+        <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+</defs>
+
+<circle cx="150" cy="150" r="145" fill="url(#glow)"/>
+
+<g fill="none" stroke="#22d3ee" opacity=".45">
+    <circle cx="150" cy="150" r="65"/>
+    <circle cx="150" cy="150" r="95" stroke-dasharray="5 7"/>
+    <circle cx="150" cy="150" r="125" stroke-dasharray="3 8"/>
+</g>
+
+<g stroke="#22d3ee" stroke-width="2" opacity=".8">
+    <path d="M150 150L150 25"/>
+    <path d="M150 150L260 85"/>
+    <path d="M150 150L260 215"/>
+    <path d="M150 150L150 275"/>
+    <path d="M150 150L40 215"/>
+    <path d="M150 150L40 85"/>
+</g>
+
+<g fill="#164e63" stroke="#67e8f9" stroke-width="2">
+    <circle cx="150" cy="25" r="15"/>
+    <circle cx="260" cy="85" r="15"/>
+    <circle cx="260" cy="215" r="15"/>
+    <circle cx="150" cy="275" r="15"/>
+    <circle cx="40" cy="215" r="15"/>
+    <circle cx="40" cy="85" r="15"/>
+</g>
+
+<g fill="#67e8f9">
+    <circle cx="150" cy="25" r="5"/>
+    <circle cx="260" cy="85" r="5"/>
+    <circle cx="260" cy="215" r="5"/>
+    <circle cx="150" cy="275" r="5"/>
+    <circle cx="40" cy="215" r="5"/>
+    <circle cx="40" cy="85" r="5"/>
+</g>
+
+<circle cx="150" cy="150" r="48"
+fill="#155e75" stroke="#67e8f9" stroke-width="3"/>
+
+<path d="M159 110L121 157H148L140 190L181 139H153Z"
+fill="#a5f3fc"/>
+
+</svg>

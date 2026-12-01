@@ -1,0 +1,23 @@
+# Node.js dependencies
+node_modules/
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary files
+.DS_Store
+Thumbs.db
+# Backup files
+*_backup.*
+*_before_*.*
